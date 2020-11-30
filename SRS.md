@@ -1,25 +1,25 @@
 # Chapter 1
 ## Introduction
-# 1.1 Purpose
+### 1.1 Purpose
 The purpose of BLOOD BANK MANAGEMENT is a website which is built in such a way that it could suit for
 all type of blood banks in future. One important future purpose of this website is the availability of location
 based blood bank details and extraction of location based donor’s detail, which is very helpful to the acceptant
 people. All the time the network facilities cannot be use. This time donor request does not reach in proper
 time, this can be avoid through adding some message sending procedure this will help to find proper blood
 donor in time. This will provide availability of blood in time.
-1.2 Intended Audience
+### 1.2 Intended Audience
 Our Intended audience is:
 • Proper blood donor
 • Hospital management
 • Blood receiver
 • Blood exchanger
-1.3 Intended Use
+### 1.3 Intended Use
 This website is intended to monitor Blood Bank data, Blood group, Blood stock, Donor List. It manages
 all the Blood Bank, Donor, Blood stock data. The project is entirely administrative and therefore access is
 guaranteed only to the administrator. The project’s aim is to develop a website which can minimize the manual
 work for Blood Bank, Donor, Blood Group management. It monitors all of the Blood Group information,
 Blood cells, Blood supply and Donor list.
-1.4 Product Scope
+### 1.4 Product Scope
 This website is built in such a way that it suits for all type of blood bank in future.so every effort is taken
 to implement this project in this blood bank, on successful implementation in this blood bank, we can target
 other blood banks in the city. This project have the following modules, to manage all the requirements of the
@@ -36,10 +36,10 @@ Chapter 1: Introduction 3
 • Exchange blood list
 • Logout
 4
-### Chapter 2
-Overall Description
-2.1 User Stories
-2.1.1 As an outside/inside user
+# Chapter 2
+## Overall Description
+### 2.1 User Stories
+### 2.1.1 As an outside/inside user
 User Story- Anyone who wants to visit the blood bank management web page or get information
 As a User:
 I want to see the information and also might want to login to the admin panel. But if I only want to see the
@@ -49,7 +49,7 @@ Confirmation/Acceptance criteria:
 • This homepage is for all user, all can see this page and get and idea about this website
 • User can see about the work or information about this website
 • They can go to the login page through this page
-2.1.2 As a donor User:
+### 2.1.2 As a donor User:
 User story- if anyone wants to register as a donor and want to see the blood stoke list
 As a donor User:
 First, I have to go to the login page to log in to the system then select donor registration page for registering
@@ -60,7 +60,7 @@ Confirmation/Acceptance criteria:
 • If registration is not successful then they have to do registration again
 • Donor can see all the donor list and blood groups in the stoke blood list
 Chapter 2: Overall Description 5
-2.1.3 As a blood receiver/collector:
+### 2.1.3 As a blood receiver/collector:
 User Story- I need blood so I want to get the information about the blood group or blood type.
 As a blood receiver:
 First I have to go to the login page to log in to the system then go to the stoke blood list for collecting
@@ -72,7 +72,7 @@ blood if it is available in the stoke blood list. Confirmation/Acceptance criter
 • Collector can put their information in the registration field
 • Collector also can check the out-stock blood list for checking if their required blood group is in stoke or
 not.
-2.1.4 As a blood exchanger:
+### 2.1.4 As a blood exchanger:
 User Story- I want to exchange the blood group with another blood bank if my required blood group or blood
 type isn’t available in the stoke blood list
 As a blood exchanger:
@@ -83,7 +83,7 @@ am done i can logout of the system and go back to the login page. Confirmation/A
 • Exchanger can exchange blood group with another blood bank
 • They also can see the blood group of donors in the exchange blood list
 • Exchanger can put their information in the exchange blood registration field
-2.2 User Classes and Characteristics
+### 2.2 User Classes and Characteristics
 In Blood Bank Management System there shall have three types of users in the system: System owner and
 System user.In here the system admin and the donor are the system users. Admin has full privilege on the
 system’s functions.They also have control and knowledge of the entire system and the Public can view the
@@ -100,16 +100,16 @@ Chapter 2: Overall Description 6
 triple, and triple (AS), quadruple packs.
 • To provide synchronized and centralized donor and blood stock databases. To provide immediate storage
 and retrieval of data and information.
-2.4 Operating Environment
+### 2.4 Operating Environment
 Software Requirements: Operating System : Windows Xp, Windows 7/8/10. Front End : PHP. Back End :
 My Sql. Technology : Wamp Server.
 Hardware Requirements: Processor : i3 , Hard Disk : 80 GB , Memory : 1GB RAM. enditemize
-2.5 Constraints
+### 2.5 Constraints
 • End user’s will not be able to get the information about the availability of the blood in the bank of which
 he/she is donated.
 • Only the Admin has all right to edit the things in the End User’s Profile.
 • GUI will be only in English so another language user can’t use this system properly
-2.6 Assumptions
+### 2.6 Assumptions
 There are:
 • Every donor has a mobile phone.
 • The system doesn’t keep the details of the gathering stock of blood
@@ -123,17 +123,17 @@ process is considered as a process which is in outside of the scope.
 authorities to the system admin. Therefore, doctor, patient are not directs users of the system.
 7
 ### Chapter 3
-Requirements
-3.1 Functional Requirements
-3.1.1 Login:
+## Requirements
+### 3.1 Functional Requirements
+### 3.1.1 Login:
 The system provides security features through username-password matching where only authorized users can
 access the system with different authorization levels. Admin Input:-Username, Password Output: - Invalid or
 Update Blood Details, logout.
-3.1.2 Donor Profile Registration
+### 3.1.2 Donor Profile Registration
 This allows the healthy public to register as volunteer donors. Input:- Donor/ Recipient Id, Name, Date
 of Birth, Sex, Blood Group, Address, Contact Number, Email Address, Diseases (if any),Aadhar Card No.
 Output: - Successfully Registered
-3.1.3 Blood Stock Management
+### 3.1.3 Blood Stock Management
 The blood bank staffs can manage the blood stock starting from the blood collection, to blood screening,
 processing, storage, transference and transfusion through this system. Each process or work-flow can be
 traced from the database. The system will also raise alert to the staff whenever the blood quantity is below
@@ -141,7 +141,7 @@ its par level or when the blood in stock has expired. Donor/Recipient Management
 The records of all donors/recipients and their history are kept in one centralized database and thus reducing
 duplicate data in the database. The record of donation is maintained by the system.
 Input:-Blood Type , Output:-No. of Blood Bottle Available
-3.1.4 Reporting
+### 3.1.4 Reporting
 The system is able to generate pre-defined reports such as the list of donors, recipients, staffs, the blood
 quantity in the bank and charts. Input:-Admin Username, Admin Password Output:-Today’s Report, Month
 Report, Year Report.
