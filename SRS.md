@@ -51,10 +51,12 @@ Confirmation/Acceptance criteria:
 1. • They can go to the login page through this page
 ### 2.1.2 As a donor User:
 User story- if anyone wants to register as a donor and want to see the blood stoke list
+
 As a donor User:
 First, I have to go to the login page to log in to the system then select donor registration page for registering
 my information. Then after doing blood donation the registration will be successful and I will be able to see
 my information in Donor list and my blood group will be safe in stoke blood.
+
 Confirmation/Acceptance criteria:
 1. • Donor can put their information in registration field
 1. • If registration is not successful then they have to do registration again
@@ -62,11 +64,13 @@ Confirmation/Acceptance criteria:
 Chapter 2: Overall Description 5
 ### 2.1.3 As a blood receiver/collector:
 User Story- I need blood so I want to get the information about the blood group or blood type.
+
 As a blood receiver:
 First I have to go to the login page to log in to the system then go to the stoke blood list for collecting
 information about the required blood type and group. After finding the required blood group from stoke
 blood list, I have to complete my registration process as a collector and then I will able to collect my required
-blood if it is available in the stoke blood list. Confirmation/Acceptance criteria:
+blood if it is available in the stoke blood list.
+ Confirmation/Acceptance criteria:
 1. • Collector can find their required blood group
 1. • They also can see all the donors and the required blood group in the stoke blood list
 1. • Collector can put their information in the registration field
@@ -75,11 +79,13 @@ blood if it is available in the stoke blood list. Confirmation/Acceptance criter
 ### 2.1.4 As a blood exchanger:
 User Story- I want to exchange the blood group with another blood bank if my required blood group or blood
 type isn’t available in the stoke blood list
+
 As a blood exchanger:
 First I have to go to the login page to log in to the system then go to the exchange blood list for exchanging the
 blood group with another blood bank. After finding the required exchanger I have to complete the exchange
 blood registration process and then I will able to exchange the blood group with another bank. Then after i
-am done i can logout of the system and go back to the login page. Confirmation/Acceptance criteria:
+am done i can logout of the system and go back to the login page.
+ Confirmation/Acceptance criteria:
 1. • Exchanger can exchange blood group with another blood bank
 1. • They also can see the blood group of donors in the exchange blood list
 1. • Exchanger can put their information in the exchange blood registration field
