@@ -123,8 +123,8 @@ process is considered as a process which is in outside of the scope.
 authorities to the system admin. Therefore, doctor, patient are not directs users of the system.
 7
 # Chapter 3
-## Requirements
-### 3.1 Functional Requirements
+## Requirement
+**3.1 Functional Requirements**
 ### 3.1.1 Login:
 The system provides security features through username-password matching where only authorized users can
 access the system with different authorization levels. Admin Input:-Username, Password Output: - Invalid or
