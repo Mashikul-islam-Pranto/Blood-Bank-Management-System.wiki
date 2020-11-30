@@ -36,7 +36,7 @@ Chapter 1: Introduction 3
 • Exchange blood list
 • Logout
 4
-Chapter 2
+### Chapter 2
 Overall Description
 2.1 User Stories
 2.1.1 As an outside/inside user
@@ -122,7 +122,7 @@ process is considered as a process which is in outside of the scope.
 • A doctor or a patient can request for an exact blood group. But the request comes through blood bank
 authorities to the system admin. Therefore, doctor, patient are not directs users of the system.
 7
-Chapter 3
+### Chapter 3
 Requirements
 3.1 Functional Requirements
 3.1.1 Login:
