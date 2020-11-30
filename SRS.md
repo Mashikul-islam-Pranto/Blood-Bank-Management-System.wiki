@@ -1,4 +1,4 @@
-**# Chapter 1**
+# Chapter 1
 ## Introduction
 ### 1.1 Purpose
 The purpose of BLOOD BANK MANAGEMENT is a website which is built in such a way that it could suit for
@@ -36,7 +36,7 @@ Chapter 1: Introduction 3
 • Exchange blood list
 • Logout
 4
-**# Chapter 2**
+# ****Chapter 2
 ## Overall Description
 ### 2.1 User Stories
 ### 2.1.1 As an outside/inside user
