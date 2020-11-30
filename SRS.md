@@ -9,10 +9,10 @@ time, this can be avoid through adding some message sending procedure this will 
 donor in time. This will provide availability of blood in time.
 ### 1.2 Intended Audience
 Our Intended audience is:
-1. • Proper blood donor
-1. • Hospital management
-1. • Blood receiver
-1. • Blood exchanger
+1. Proper blood donor
+1. Hospital management
+1. Blood receiver
+1. Blood exchanger
 ### 1.3 Intended Use
 This website is intended to monitor Blood Bank data, Blood group, Blood stock, Donor List. It manages
 all the Blood Bank, Donor, Blood stock data. The project is entirely administrative and therefore access is
@@ -25,16 +25,16 @@ to implement this project in this blood bank, on successful implementation in th
 other blood banks in the city. This project have the following modules, to manage all the requirements of the
 blood bank.
 Chapter 1: Introduction 3
-• Homepage with information
-• User login
-• Contact
-• Doctor details
-• Blood donor details
-• Blood collection details
-• Stock blood list
-• Out of stock blood list
-• Exchange blood list
-• Logout
+>  • Homepage with information
+>  • User login
+>  • Contact
+>  • Doctor details
+>  • Blood donor details
+>  • Blood collection details
+>  • Stock blood list
+>  • Out of stock blood list
+>  • Exchange blood list
+>  • Logout
 4
 # Chapter 2
 ## Overall Description
