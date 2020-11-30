@@ -1,6 +1,6 @@
 ### Chapter 1
-Introduction
-1.1 Purpose
+## Introduction
+# 1.1 Purpose
 The purpose of BLOOD BANK MANAGEMENT is a website which is built in such a way that it could suit for
 all type of blood banks in future. One important future purpose of this website is the availability of location
 based blood bank details and extraction of location based donor’s detail, which is very helpful to the acceptant
