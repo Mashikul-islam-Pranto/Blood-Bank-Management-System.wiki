@@ -61,7 +61,7 @@ Confirmation/Acceptance criteria:
 1. • Donor can put their information in registration field
 1. • If registration is not successful then they have to do registration again
 1. • Donor can see all the donor list and blood groups in the stoke blood list
-Chapter 2: Overall Description 5
+
 ### 2.1.3 As a blood receiver/collector:
 User Story- I need blood so I want to get the information about the blood group or blood type.
 
@@ -70,12 +70,13 @@ First I have to go to the login page to log in to the system then go to the stok
 information about the required blood type and group. After finding the required blood group from stoke
 blood list, I have to complete my registration process as a collector and then I will able to collect my required
 blood if it is available in the stoke blood list.
+
  Confirmation/Acceptance criteria:
 1. • Collector can find their required blood group
 1. • They also can see all the donors and the required blood group in the stoke blood list
 1. • Collector can put their information in the registration field
-1. • Collector also can check the out-stock blood list for checking if their required blood group is in stoke or
-1. not.
+1. • Collector also can check the out-stock blood list for checking if their required blood group is in stoke or not
+
 ### 2.1.4 As a blood exchanger:
 User Story- I want to exchange the blood group with another blood bank if my required blood group or blood
 type isn’t available in the stoke blood list
@@ -85,34 +86,30 @@ First I have to go to the login page to log in to the system then go to the exch
 blood group with another blood bank. After finding the required exchanger I have to complete the exchange
 blood registration process and then I will able to exchange the blood group with another bank. Then after i
 am done i can logout of the system and go back to the login page.
+
  Confirmation/Acceptance criteria:
 1. • Exchanger can exchange blood group with another blood bank
 1. • They also can see the blood group of donors in the exchange blood list
 1. • Exchanger can put their information in the exchange blood registration field
 ### 2.2 User Classes and Characteristics
-In Blood Bank Management System there shall have three types of users in the system: System owner and
+In Blood Bank Management System there shall have three types of users in system: System owner and
 System user.In here the system admin and the donor are the system users. Admin has full privilege on the
 system’s functions.They also have control and knowledge of the entire system and the Public can view the
 blood donation events and donate or can make requests for donation (Donor and Recipients fall under this
 category).
-2.3 User Needs
+
 1. • To provide a means for the blood bank to publicize and advertise blood donation programs
 1. • To provide an efficient donor and blood stock management functions to the blood bank by recording the
 1. donor and blood details.
-1. • To improve the efficiency of blood stock management by alerting the blood bank staff when the blood
-1. quantity is below its par level or when the blood stock has expired.
-1. Chapter 2: Overall Description 6
-1. • To provide pure blood with no wastages blood is collected in different types of packs. They are double,
-1. triple, and triple (AS), quadruple packs.
-1. • To provide synchronized and centralized donor and blood stock databases. To provide immediate storage
-1. and retrieval of data and information.
+1. • To improve the efficiency of blood stock management by alerting the blood bank staff when the blood quantity is below its par level or when the blood stock has expired.
+1. • To provide pure blood with no wastages blood is collected in different types of packs. They are double, triple, and triple (AS), quadruple packs.
+1. • To provide synchronized and centralized donor and blood stock databases. To provide immediate storage and retrieval of data and information.
 ### 2.4 Operating Environment
 Software Requirements: Operating System : Windows Xp, Windows 7/8/10. Front End : PHP. Back End :
 My Sql. Technology : Wamp Server.
 Hardware Requirements: Processor : i3 , Hard Disk : 80 GB , Memory : 1GB RAM. enditemize
 ### 2.5 Constraints
-1. • End user’s will not be able to get the information about the availability of the blood in the bank of which
-1. he/she is donated.
+1. • End user’s will not be able to get the information about the availability of the blood in the bank of which he/she is donated.
 1. • Only the Admin has all right to edit the things in the End User’s Profile.
 1. • GUI will be only in English so another language user can’t use this system properly
 ### 2.6 Assumptions
@@ -122,12 +119,8 @@ There are:
 1. • The system database will be accessible in real time
 1. • The donor doesn’t submit any fake reports to his system.
 1. • The donors who want to contribute to a donation will definitely reply to the request of system.
-1. • The installation of the system to the website server hasn’t considered as a process inside the system
-1. that process will do by the authorities who controlling the website Therefore, in here the installation the
-1. process is considered as a process which is in outside of the scope.
-1. • A doctor or a patient can request for an exact blood group. But the request comes through blood bank
-1. authorities to the system admin. Therefore, doctor, patient are not directs users of the system.
-7
+1. • The installation of the system to the website server hasn’t considered as a process inside the system that process will do by the authorities who controlling the website Therefore, in here the installation the process is considered as a process which is in outside of the scope.
+1. • A doctor or a patient can request for an exact blood group. But the request comes through blood bank authorities to the system admin. Therefore, doctor, patient are not directs users of the system.
 # Chapter 3
 #### Requirement
 ## 3.1 Functional Requirements
@@ -151,7 +144,7 @@ Input:-Blood Type , Output:-No. of Blood Bottle Available
 The system is able to generate pre-defined reports such as the list of donors, recipients, staffs, the blood
 quantity in the bank and charts. Input:-Admin Username, Admin Password Output:-Today’s Report, Month
 Report, Year Report.
-Chapter 3: Requirements 8
+
 ## 3.2 Non Functional Requirements
 A Characteristics of a quality SRS is that in addition to describing the functional requirements of a system, it
 will also provide detailed coverage of the non-functional requirements. In practice, this would entail a detailed
@@ -188,8 +181,7 @@ outside and delivery/recipients of blood bags between these banks or hospitals a
 •Destruction Details.
 •Blood bank management system is integrated with the lab module for blood crossmatch and grouping
 # Appendices
-9
-10
+
 # Appendix A
 ## Glossary
 With the theoretical inclination of our syllabus it becomes very essential to take the at most advantage of
