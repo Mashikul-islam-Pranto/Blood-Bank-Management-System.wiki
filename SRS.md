@@ -25,16 +25,16 @@ to implement this project in this blood bank, on successful implementation in th
 other blood banks in the city. This project have the following modules, to manage all the requirements of the
 blood bank.
 Chapter 1: Introduction 3
->  • Homepage with information
->  • User login
->  • Contact
->  • Doctor details
->  • Blood donor details
->  • Blood collection details
->  • Stock blood list
->  • Out of stock blood list
->  • Exchange blood list
->  • Logout
+1. • Homepage with information
+1.  • User login
+1.  • Contact
+1.  • Doctor details
+1. • Blood donor details
+1. • Blood collection details
+1.   • Stock blood list
+1.  • Out of stock blood list
+1.  • Exchange blood list
+1. • Logout
 4
 # Chapter 2
 ## Overall Description
@@ -46,9 +46,9 @@ I want to see the information and also might want to login to the admin panel. B
 doctors name or about the blood bank or their contact no. or how they can help people I can see that in this
 home page.
 Confirmation/Acceptance criteria:
-• This homepage is for all user, all can see this page and get and idea about this website
-• User can see about the work or information about this website
-• They can go to the login page through this page
+1. • This homepage is for all user, all can see this page and get and idea about this website
+1. • User can see about the work or information about this website
+1. • They can go to the login page through this page
 ### 2.1.2 As a donor User:
 User story- if anyone wants to register as a donor and want to see the blood stoke list
 As a donor User:
@@ -56,9 +56,9 @@ First, I have to go to the login page to log in to the system then select donor 
 my information. Then after doing blood donation the registration will be successful and I will be able to see
 my information in Donor list and my blood group will be safe in stoke blood.
 Confirmation/Acceptance criteria:
-• Donor can put their information in registration field
-• If registration is not successful then they have to do registration again
-• Donor can see all the donor list and blood groups in the stoke blood list
+1. • Donor can put their information in registration field
+1. • If registration is not successful then they have to do registration again
+1. • Donor can see all the donor list and blood groups in the stoke blood list
 Chapter 2: Overall Description 5
 ### 2.1.3 As a blood receiver/collector:
 User Story- I need blood so I want to get the information about the blood group or blood type.
@@ -67,11 +67,11 @@ First I have to go to the login page to log in to the system then go to the stok
 information about the required blood type and group. After finding the required blood group from stoke
 blood list, I have to complete my registration process as a collector and then I will able to collect my required
 blood if it is available in the stoke blood list. Confirmation/Acceptance criteria:
-• Collector can find their required blood group
-• They also can see all the donors and the required blood group in the stoke blood list
-• Collector can put their information in the registration field
-• Collector also can check the out-stock blood list for checking if their required blood group is in stoke or
-not.
+1. • Collector can find their required blood group
+1. • They also can see all the donors and the required blood group in the stoke blood list
+1. • Collector can put their information in the registration field
+1. • Collector also can check the out-stock blood list for checking if their required blood group is in stoke or
+1. not.
 ### 2.1.4 As a blood exchanger:
 User Story- I want to exchange the blood group with another blood bank if my required blood group or blood
 type isn’t available in the stoke blood list
@@ -80,9 +80,9 @@ First I have to go to the login page to log in to the system then go to the exch
 blood group with another blood bank. After finding the required exchanger I have to complete the exchange
 blood registration process and then I will able to exchange the blood group with another bank. Then after i
 am done i can logout of the system and go back to the login page. Confirmation/Acceptance criteria:
-• Exchanger can exchange blood group with another blood bank
-• They also can see the blood group of donors in the exchange blood list
-• Exchanger can put their information in the exchange blood registration field
+1. • Exchanger can exchange blood group with another blood bank
+1. • They also can see the blood group of donors in the exchange blood list
+1. • Exchanger can put their information in the exchange blood registration field
 ### 2.2 User Classes and Characteristics
 In Blood Bank Management System there shall have three types of users in the system: System owner and
 System user.In here the system admin and the donor are the system users. Admin has full privilege on the
@@ -90,37 +90,37 @@ system’s functions.They also have control and knowledge of the entire system a
 blood donation events and donate or can make requests for donation (Donor and Recipients fall under this
 category).
 2.3 User Needs
-• To provide a means for the blood bank to publicize and advertise blood donation programs
-• To provide an efficient donor and blood stock management functions to the blood bank by recording the
-donor and blood details.
-• To improve the efficiency of blood stock management by alerting the blood bank staff when the blood
-quantity is below its par level or when the blood stock has expired.
-Chapter 2: Overall Description 6
-• To provide pure blood with no wastages blood is collected in different types of packs. They are double,
-triple, and triple (AS), quadruple packs.
-• To provide synchronized and centralized donor and blood stock databases. To provide immediate storage
-and retrieval of data and information.
+1. • To provide a means for the blood bank to publicize and advertise blood donation programs
+1. • To provide an efficient donor and blood stock management functions to the blood bank by recording the
+1. donor and blood details.
+1. • To improve the efficiency of blood stock management by alerting the blood bank staff when the blood
+1. quantity is below its par level or when the blood stock has expired.
+1. Chapter 2: Overall Description 6
+1. • To provide pure blood with no wastages blood is collected in different types of packs. They are double,
+1. triple, and triple (AS), quadruple packs.
+1. • To provide synchronized and centralized donor and blood stock databases. To provide immediate storage
+1. and retrieval of data and information.
 ### 2.4 Operating Environment
 Software Requirements: Operating System : Windows Xp, Windows 7/8/10. Front End : PHP. Back End :
 My Sql. Technology : Wamp Server.
 Hardware Requirements: Processor : i3 , Hard Disk : 80 GB , Memory : 1GB RAM. enditemize
 ### 2.5 Constraints
-• End user’s will not be able to get the information about the availability of the blood in the bank of which
-he/she is donated.
-• Only the Admin has all right to edit the things in the End User’s Profile.
-• GUI will be only in English so another language user can’t use this system properly
+1. • End user’s will not be able to get the information about the availability of the blood in the bank of which
+1. he/she is donated.
+1. • Only the Admin has all right to edit the things in the End User’s Profile.
+1. • GUI will be only in English so another language user can’t use this system properly
 ### 2.6 Assumptions
 There are:
-• Every donor has a mobile phone.
-• The system doesn’t keep the details of the gathering stock of blood
-• The system database will be accessible in real time
-• The donor doesn’t submit any fake reports to his system.
-• The donors who want to contribute to a donation will definitely reply to the request of system.
-• The installation of the system to the website server hasn’t considered as a process inside the system
-that process will do by the authorities who controlling the website Therefore, in here the installation the
-process is considered as a process which is in outside of the scope.
-• A doctor or a patient can request for an exact blood group. But the request comes through blood bank
-authorities to the system admin. Therefore, doctor, patient are not directs users of the system.
+1. • Every donor has a mobile phone.
+1. • The system doesn’t keep the details of the gathering stock of blood
+1. • The system database will be accessible in real time
+1. • The donor doesn’t submit any fake reports to his system.
+1. • The donors who want to contribute to a donation will definitely reply to the request of system.
+1. • The installation of the system to the website server hasn’t considered as a process inside the system
+1. that process will do by the authorities who controlling the website Therefore, in here the installation the
+1. process is considered as a process which is in outside of the scope.
+1. • A doctor or a patient can request for an exact blood group. But the request comes through blood bank
+1. authorities to the system admin. Therefore, doctor, patient are not directs users of the system.
 7
 # Chapter 3
 #### Requirement
@@ -135,7 +135,7 @@ of Birth, Sex, Blood Group, Address, Contact Number, Email Address, Diseases (if
 Output: - Successfully Registered
 ### 3.1.3 Blood Stock Management
 The blood bank staffs can manage the blood stock starting from the blood collection, to blood screening,
-processing, storage, transference and transfusion through this system. Each process or work-flow can be
+processing, storage, transference, and transfusion through this system. Each process or work-flow can be
 traced from the database. The system will also raise alert to the staff whenever the blood quantity is below
 its par level or when the blood in stock has expired. Donor/Recipient Management.
 The records of all donors/recipients and their history are kept in one centralized database and thus reducing
