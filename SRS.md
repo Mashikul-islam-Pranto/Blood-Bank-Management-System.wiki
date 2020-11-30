@@ -146,29 +146,29 @@ The system is able to generate pre-defined reports such as the list of donors, r
 quantity in the bank and charts. Input:-Admin Username, Admin Password Output:-Today’s Report, Month
 Report, Year Report.
 Chapter 3: Requirements 8
-3.2 Non Functional Requirements
+## 3.2 Non Functional Requirements
 A Characteristics of a quality SRS is that in addition to describing the functional requirements of a system, it
 will also provide detailed coverage of the non-functional requirements. In practice, this would entail a detailed
 analysis of issues such as availability, security, usability, and maintainability. However, as this document is
 only an outline specification, It doesn’t contain the same degree of rig that would normally be expected in
 a formal SRS. Therefore, the sections below should be seen as indicative rather than providing specific (i.e.
 Testable)requirements
-3.2.1 Performance
+### 3.2.1 Performance
 The system is interactive and the delays involved are less. When connecting to the server the delay is based
 on editing the distance of the 2 systems and the configuration between them so there is high probability that
 there will be or not a successful connection in less than 20 seconds for sake of good communication.
-3.2.2 Security
+### 3.2.2 Security
 The system uses SSL (secured socket layer) in all transactions that include any confidential customer information.
 The system must automatically log out all customers after a period of inactivity
-3.2.3 Availability
+### 3.2.3 Availability
 The system should be available at all times, meaning the user can access it using application. In case of a
 hardware failure or database corruption, a replacement page will be shown. Also in case of a hardware failure
 or database corruption, backups of the database should be retrieved from the application data folder and saved
 by the administrator. It means 24 x 7 availability.
-3.2.4 Reliability
+### 3.2.4 Reliability
 As the system provides the right tools for problem solving it is made in such a way that the system is reliable
 in its operations and for securing the sensitive details.
-3.2.5 Safety Requirements
+### 3.2.5 Safety Requirements
 Blood bank modules maintain details about the donors and recipients. These blood bank modules are linked
 to other modules in the software for wards and OT in the hospitals, whereby any and all blood requirements
 using surgeries etc. That happens in the hospitals are known as to the bank. Important information and
@@ -181,11 +181,11 @@ outside and delivery/recipients of blood bags between these banks or hospitals a
 •Transfusion detailed and charging.
 •Destruction Details.
 •Blood bank management system is integrated with the lab module for blood crossmatch and grouping
-Appendices
+# Appendices
 9
 10
-Appendix A
-Glossary
+# Appendix A
+# Glossary
 With the theoretical inclination of our syllabus it becomes very essential to take the at most advantage of
 any opportunity of gaining practical experience that comes along. The building blocks of this Major Project
 ”BLOOD BANK Management System” was one of these opportunities. It gave us the requisite practical
