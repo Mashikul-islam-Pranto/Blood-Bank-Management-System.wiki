@@ -24,7 +24,6 @@ This website is built in such a way that it suits for all type of blood bank in 
 to implement this project in this blood bank, on successful implementation in this blood bank, we can target
 other blood banks in the city. This project have the following modules, to manage all the requirements of the
 blood bank.
-Chapter 1: Introduction 3
 1. • Homepage with information
 1.  • User login
 1.  • Contact
@@ -35,16 +34,17 @@ Chapter 1: Introduction 3
 1.  • Out of stock blood list
 1.  • Exchange blood list
 1. • Logout
-4
 # Chapter 2
 ## Overall Description
 ### 2.1 User Stories
 ### 2.1.1 As an outside/inside user
 User Story- Anyone who wants to visit the blood bank management web page or get information
+
 As a User:
 I want to see the information and also might want to login to the admin panel. But if I only want to see the
 doctors name or about the blood bank or their contact no. or how they can help people I can see that in this
 home page.
+
 Confirmation/Acceptance criteria:
 1. • This homepage is for all user, all can see this page and get and idea about this website
 1. • User can see about the work or information about this website
