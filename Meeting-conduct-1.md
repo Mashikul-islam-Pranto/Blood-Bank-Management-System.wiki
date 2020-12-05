@@ -3,14 +3,12 @@
 **Start Time:** [6:00 pm] 
 **End Time:** [6:45 pm] 
 ### Decisions 
-### ========= 
 *	PHP
 *, Sublime text
 
 *	Xaamp is selected for the database management system.
 
-### Actions 
-### ======= 
+### Actions  
  
 1.Front end of Homepage, login & logout system
 
@@ -22,15 +20,15 @@
 
 
 
-Action 	Allocated team member(s) 	deadline 
+Action   	Allocated team member(s)   	deadline 
 
-Action-1 	Pranto	31/12/2020
+Action-1   	Pranto	        31/12/2020
 
-Action-2 	Ornob 	31/12/2020
+Action-2 	Ornob 	        31/12/2020
 
-Action-3 	Mahin 	31/12/2020
+Action-3 	Mahin 	        31/12/2020
 
-Action-4 	Mahdin 	31/12/2020 
+Action-4 	Mahdin 	        31/12/2020 
 
 
 
