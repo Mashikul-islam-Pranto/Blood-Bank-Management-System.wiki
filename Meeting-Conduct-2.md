@@ -11,7 +11,7 @@
 * Started use case diagram and database schema.
 * We decided to work on the front-end. 
 
-**Tools: **
+### **Tools:**
 
 * PHP
 * Sublime text
