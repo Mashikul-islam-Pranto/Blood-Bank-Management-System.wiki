@@ -6,8 +6,9 @@
 
 **End Time:** [6:45 pm] 
 ### Decisions 
-*	PHP
-*, Sublime text
+*	PHp
+
+* Sublime text
 
 *	Xaamp is selected for the database management system.
 
@@ -29,7 +30,7 @@ Action-1   	Pranto	        31/12/2020
 
 Action-2 	Ornob 	        31/12/2020
 
-Action-3 	Shaurav 	31/12/2020
+Action-3 	Mahin 	        31/12/2020
 
 Action-4 	Mahdin 	        31/12/2020 
 
