@@ -1,6 +1,29 @@
 **Date/Location**: 28-11-2020, Google Meet.
-**Attendees:** Tanvir Mahim Ornob(1731233042),Md Mashikul Islam Pranto,Md Ehat Mahdin(1712212642),Md Fahimuzzaman Shaurav(1711764042).
+**Attendees:** Tanvir Mahim Ornob(1731233042),Md Mashikul Islam Pranto(1731913642),Md Ehat Mahdin(1712212642),Md Fahimuzzaman Shaurav(1711764042).
 **Start Time:** [6:00 pm] 
 **End Time:** [6:45 pm] 
+### Decisions 
+### ========= 
+*	PHP, Sublime text.
+*
+
+*	Xaamp is selected for the database management system.
+
+### Actions 
+### ======= 
+ 
+1.Front end of Homepage, login & logout system
+2. Front end of Donor Registration, Donor list
+3. Front end of Stock blood list, Out of stock blood list
+4. Front end of Exchange blood Registration, Exchange blood list
+
+
+Action 	Allocated team member(s) 	deadline 
+Action-1 	Pranto	31/12/2020
+Action-2 	Ornob 	31/12/2020
+Action-3 	Mahin 	31/12/2020
+Action-4 	Mahdin 	31/12/2020 
+
+
 
 
