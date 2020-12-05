@@ -4,7 +4,7 @@
 
 **Start Time:** [6:00 pm]
 
-**End Time:** [6:45 pm] 
+**End Time:** [7:00 pm] 
 
 **Decisions:**
 
