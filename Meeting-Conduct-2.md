@@ -9,14 +9,22 @@
 **Decisions:**
 
 * Started use case diagram and database schema.
-* We decided to work on the front-end.  
+* We decided to work on the front-end. 
+
+**Tools: **
+
+* PHP
+* Sublime text
+* XAMP
 
 **Coding Standard:**
+
 * HTML & CSS. At the core of every web page.
+
 * PHP
 * XAMP
-* Graphics 
-* Accessibility
-* Audio and video
-* Internationazation
+* Graphics. W3C has technologies and provides guidelines that help web designers.
+* Accessibility. As a web designer to create web applications that are universally accessible.
+* Audio and video. 
+* Internationalization
 * Privacy.
