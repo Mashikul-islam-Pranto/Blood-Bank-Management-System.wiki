@@ -4,8 +4,8 @@
 **End Time:** [6:45 pm] 
 ### Decisions 
 ### ========= 
-*	PHP, Sublime text.
-*
+*	PHP
+*, Sublime text
 
 *	Xaamp is selected for the database management system.
 
@@ -13,9 +13,13 @@
 ### ======= 
  
 1.Front end of Homepage, login & logout system
+
 2. Front end of Donor Registration, Donor list
+
 3. Front end of Stock blood list, Out of stock blood list
+
 4. Front end of Exchange blood Registration, Exchange blood list
+
 
 
 Action 	Allocated team member(s) 	deadline 
