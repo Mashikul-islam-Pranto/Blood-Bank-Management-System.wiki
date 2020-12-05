@@ -6,7 +6,7 @@
 
 **End Time:** [7:00 pm] 
 
-**Decisions:**
+### **Decisions:**
 
 * Started use case diagram and database schema.
 * We decided to work on the front-end. 
@@ -17,7 +17,7 @@
 * Sublime text
 * XAMP
 
-**Coding Standard:**
+### **Coding Standard:**
 
 * HTML & CSS. At the core of every web page.
 
