@@ -13,7 +13,7 @@
 
 ### **Tools:**
 
-* PHP
+
 * Sublime text
 * XAMP
 
