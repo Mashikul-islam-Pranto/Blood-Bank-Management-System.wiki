@@ -29,3 +29,7 @@
 * Audio and video. Sound, music, and moving pictures can greatly enhance the user experience (UX) of any website.
 * Internationalization. Creating web technologies that present barriers to many people around the world.
 * Privacy. Privacy is a major concern in the online world.
+
+**### Information Updates/Reminders**
+
+•	The next 1 weeks, we are going to work on a used case diagram, use case details and UI draft.
