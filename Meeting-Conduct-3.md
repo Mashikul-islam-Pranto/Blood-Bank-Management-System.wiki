@@ -11,7 +11,7 @@
 
 ### **Decisions:**
 
-*Two of our members have completed creating user stories. And now the other two members will do the same. 
+* Two of our members have completed creating user stories. And now the other two members will do the same. 
 
 ### **Actions**
 
