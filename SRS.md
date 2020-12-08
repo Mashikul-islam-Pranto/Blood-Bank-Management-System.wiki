@@ -1,12 +1,10 @@
 # Chapter 1
 ## Introduction
 ### 1.1 Purpose
-The purpose of BLOOD BANK MANAGEMENT is a website which is built in such a way that it could suit for
-all type of blood banks in future. One important future purpose of this website is the availability of location
-based blood bank details and extraction of location based donor’s detail, which is very helpful to the acceptant
-people. All the time the network facilities cannot be use. This time donor request does not reach in proper
-time, this can be avoid through adding some message sending procedure this will help to find proper blood
-donor in time. This will provide availability of blood in time.
+The purpose of BLOOD BANK MANAGEMENT is a website which is built in such a way that it could suit all types of blood banks in the future. One important future purpose of this website is the availability of location-based blood bank details and extraction of location-based donor’s detail, which is very helpful to the acceptant
+people. All the time the network facilities cannot be used. This time donor request does not reach in proper
+time, this can be avoided by adding some message sending procedure this will help to find proper blood
+donor in time. This will provide the availability of blood in time.
 ### 1.2 Intended Audience
 Our Intended audience is:
 1. Proper blood donor
@@ -14,15 +12,15 @@ Our Intended audience is:
 1. Blood receiver
 1. Blood exchanger
 ### 1.3 Intended Use
-This website is intended to monitor Blood Bank data, Blood group, Blood stock, Donor List. It manages
-all the Blood Bank, Donor, Blood stock data. The project is entirely administrative and therefore access is
-guaranteed only to the administrator. The project’s aim is to develop a website which can minimize the manual
+This website is intended to monitor Blood Bank data, Blood group, Bloodstock, Donor List. It manages
+all the Blood Bank, Donor, Bloodstock data. The project is entirely administrative and therefore access is
+guaranteed only to the administrator. The project’s aim is to develop a website that can minimize the manual
 work for Blood Bank, Donor, Blood Group management. It monitors all of the Blood Group information,
-Blood cells, Blood supply and Donor list.
+Blood cells, Blood supply, and Donor list.
 ### 1.4 Product Scope
-This website is built in such a way that it suits for all type of blood bank in future.so every effort is taken
+This website is built in such a way that it suits all types of blood banks in the future. so every effort is taken
 to implement this project in this blood bank, on successful implementation in this blood bank, we can target
-other blood banks in the city. This project have the following modules, to manage all the requirements of the
+other blood banks in the city. This project has the following modules, to manage all the requirements of the
 blood bank.
 1. • Homepage with information
 1.  • User login
@@ -41,31 +39,31 @@ blood bank.
 User Story- Anyone who wants to visit the blood bank management web page or get information
 
 As a User:
-I want to see the information and also might want to login to the admin panel. But if I only want to see the
-doctors name or about the blood bank or their contact no. or how they can help people I can see that in this
+I want to see the information and also might want to login into the admin panel. But if I only want to see the
+doctor's name or about the blood bank or their contact no. or how they can help people I can see that in this
 home page.
 
 Confirmation/Acceptance criteria:
-1. • This homepage is for all user, all can see this page and get and idea about this website
+1. • This homepage is for all user, all can see this page and get an idea about this website
 1. • User can see about the work or information about this website
 1. • They can go to the login page through this page
 ### 2.1.2 As a donor User:
 User story- if anyone wants to register as a donor and want to see the blood stoke list
 
 As a donor User:
-First, I have to go to the login page to log in to the system then select donor registration page for registering
+First, I have to go to the login page to log in to the system then select the donor registration page for registering
 my information. Then after doing blood donation the registration will be successful and I will be able to see
-my information in Donor list and my blood group will be safe in stoke blood.
+my information in the Donor list and my blood group will be safe in stoke blood.
 
 Confirmation/Acceptance criteria:
-1. • Donor can put their information in registration field
+1. • Donor can put their information in the registration field
 1. • If registration is not successful then they have to do registration again
 1. • Donor can see all the donor list and blood groups in the stoke blood list
 
 ### 2.1.3 As a blood receiver/collector:
 User Story- I need blood so I want to get the information about the blood group or blood type.
 
-As a blood receiver:
+As blood receiver:
 First I have to go to the login page to log in to the system then go to the stoke blood list for collecting
 information about the required blood type and group. After finding the required blood group from stoke
 blood list, I have to complete my registration process as a collector and then I will able to collect my required
@@ -85,23 +83,23 @@ As a blood exchanger:
 First I have to go to the login page to log in to the system then go to the exchange blood list for exchanging the
 blood group with another blood bank. After finding the required exchanger I have to complete the exchange
 blood registration process and then I will able to exchange the blood group with another bank. Then after i
-am done i can logout of the system and go back to the login page.
+am done I can log out of the system and go back to the login page.
 
  Confirmation/Acceptance criteria:
 1. • Exchanger can exchange blood group with another blood bank
 1. • They also can see the blood group of donors in the exchange blood list
 1. • Exchanger can put their information in the exchange blood registration field
 ### 2.2 User Classes and Characteristics
-In Blood Bank Management System there shall have three types of users in system: System owner and
-System user.In here the system admin and the donor are the system users. Admin has full privilege on the
-system’s functions.They also have control and knowledge of the entire system and the Public can view the
-blood donation events and donate or can make requests for donation (Donor and Recipients fall under this
+In Blood Bank Management System there shall have three types of users system: System owner and
+System user. In here the system admin and the donor are the system users. Admin has full privilege on the
+system’s functions. They also have control and knowledge of the entire system and the Public can view the
+blood donation events and donate or can make requests for donations (Donor and Recipients fall under this
 category).
 
 1. • To provide a means for the blood bank to publicize and advertise blood donation programs
-1. • To provide an efficient donor and blood stock management functions to the blood bank by recording the
+1. • To provide efficient donor and bloodstock management functions to the blood bank by recording the
 1. donor and blood details.
-1. • To improve the efficiency of blood stock management by alerting the blood bank staff when the blood quantity is below its par level or when the blood stock has expired.
+1. • To improve the efficiency of blood stock management by alerting the blood bank staff when the blood quantity is below its par level or when the bloodstock has expired.
 1. • To provide pure blood with no wastages blood is collected in different types of packs. They are double, triple, and triple (AS), quadruple packs.
 1. • To provide synchronized and centralized donor and blood stock databases. To provide immediate storage and retrieval of data and information.
 ### 2.4 Operating Environment
