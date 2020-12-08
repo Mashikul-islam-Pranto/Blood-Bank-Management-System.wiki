@@ -45,12 +45,15 @@ Key bindings, menus, snippets, macros, completions, and more - just about everyt
 
 Get the most out of your widescreen monitor with split editing support. Edit files side by side, or edit two locations in the one file. You can edit with as many rows and columns as you wish. Take advantage of multiple monitors by editing with multiple windows, and using multiple splits in each window.
 
-Take a look at the View ▶ Layout menu for split editing options. To open multiple views into the one file, use the File ▶ New View into File menu item.
+Take a look at the View ▶ Layout menu for split editing options. To open multiple views into one file, use the File ▶ New View into File menu item.
 
 **INSTANT PROJECT SWITCH**
 
-Projects in Sublime Text capture the full contents of the workspace, including modified and unsaved files. You can switch between projects in a manner similar to Goto Anything, and the switch is instant, with no save prompts - all your modifications will be restored next time the project is opened.
+Projects in Sublime Text capture the full contents of the workspace, including modified and unsaved files. You can switch between projects like Goto Anything, and the switch is instant, with no save prompts - all your modifications will be restored next time the project is opened.
 
 **PERFORMANCE**
 
 Sublime Text is built from custom components, providing for unmatched responsiveness. From a powerful, custom cross-platform UI toolkit, to an unmatched syntax highlighting engine, Sublime Text sets the bar for performance.
+
+
+### **2.XAMPP** 
