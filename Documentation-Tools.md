@@ -14,3 +14,43 @@ Sublime Text is a shareware cross-platform source code editor with a Python appl
 * Extensive customizability via JSON settings files, including project-specific and platform-specific settings.
 * Cross-platform (Windows, macOS, and Linux) and Supportive Plugins for cross-platform.
 * Compatible with many language grammars from TextMate.
+
+**GOTO ANYTHING**
+
+Use Goto Anything to open files with only a few keystrokes, and instantly jump to symbols, lines, or words.
+
+Triggered by Ctrl+P, it is possible to:
+
+Type part of a file name to open it.
+Type @ to jump to symbols, # to search within the file, and: to go to a line number.
+These shortcuts can be combined, so tp@rf may take you to a function read_file within a file text_parser.py. Similarly, tp:100 would take you to line 100 of the same file.
+
+**MULTIPLE SELECTIONS**
+
+Make ten changes at the same time, not one change ten times. Multiple selections allow you to interactively change many lines at once, rename variables with ease, and manipulate files faster than ever.
+
+Try pressing Ctrl+Shift+L to split the selection into lines and Ctrl+D to select the next occurrence of the selected word. To make multiple selections with the mouse, take a look at the Column Selection documentation.
+
+**COMMAND PALETTE**
+
+The Command Palette holds infrequently used functionality, like sorting, changing the syntax, and changing the indentation settings. With just a few keystrokes, you can search for what you want, without ever having to navigate through the menus or remember obscure key bindings.
+
+Show the Command Palette with Ctrl+Shift+P.
+
+**CUSTOMIZE ANYTHING**
+
+Key bindings, menus, snippets, macros, completions, and more - just about everything in Sublime Text is customizable with simple JSON files. This system gives you flexibility as settings can be specified on a per-file type and per-project basis.
+
+**SPLIT EDITING**
+
+Get the most out of your widescreen monitor with split editing support. Edit files side by side, or edit two locations in the one file. You can edit with as many rows and columns as you wish. Take advantage of multiple monitors by editing with multiple windows, and using multiple splits in each window.
+
+Take a look at the View ▶ Layout menu for split editing options. To open multiple views into the one file, use the File ▶ New View into File menu item.
+
+**INSTANT PROJECT SWITCH**
+
+Projects in Sublime Text capture the full contents of the workspace, including modified and unsaved files. You can switch between projects in a manner similar to Goto Anything, and the switch is instant, with no save prompts - all your modifications will be restored next time the project is opened.
+
+**PERFORMANCE**
+
+Sublime Text is built from custom components, providing for unmatched responsiveness. From a powerful, custom cross-platform UI toolkit, to an unmatched syntax highlighting engine, Sublime Text sets the bar for performance.
