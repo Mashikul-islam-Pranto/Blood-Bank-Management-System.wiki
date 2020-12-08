@@ -1,6 +1,6 @@
 ### **Tools**
 
-1. ### **Sublime text**
+**1.** ### **Sublime text**
 
 Sublime Text is a shareware cross-platform source code editor with a Python application programming interface (API). It natively supports many programming languages and markup languages, and functions can be added by users with plugins, typically community-built and maintained under free-software licenses.
 
