@@ -67,7 +67,7 @@ $a = foo(
     sprintf( __( 'The best pet is a %s.' ), 'cat' )
 );
 
-### **Opening and Closing PHP Tags **
+### **Opening and Closing PHP Tags**
 When embedding multi-line PHP snippets within an HTML block, the PHP open and close tags must be on a line by themselves
 
 ### **Example**
@@ -89,3 +89,8 @@ variable name should in lower case.
 
 ### **Example**
 function some_name( $some_variable ) { [...] }
+
+Files should be named descriptively using lowercase letters. Hyphens should separate words.
+
+### **Example**
+my-plugin-name.php
