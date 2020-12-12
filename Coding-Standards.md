@@ -8,7 +8,7 @@ Some parts of the WordPress code structure for PHP markup are inconsistent in th
 Single and double quotes are using when it is appropriate. Evaluating anything in the string, using single quotes.
 
 ### **Example:**
-# echo '<a href="/static/link" title="Yeah yeah!">Link name</a>';
+#### echo '<a href="/static/link" title="Yeah yeah!">Link name</a>';
 # echo "<a href='$link' title='$linktitle'>$linkname</a>";
 
 ### **Indentation**
