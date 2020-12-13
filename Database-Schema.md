@@ -1,0 +1,1 @@
+![Database Schema](https://user-images.githubusercontent.com/74922786/102021287-03f3aa80-3da9-11eb-9472-0ecffdd8b51a.png)
