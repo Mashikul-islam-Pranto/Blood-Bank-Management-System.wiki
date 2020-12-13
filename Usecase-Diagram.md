@@ -1,1 +1,1 @@
-![](blob:https://web.whatsapp.com/df232ebd-341f-453f-8066-de82f6244239)
+![](file:///C:/Users/ornob/OneDrive/Desktop/df232ebd-341f-453f-8066-de82f6244239.jpg)
