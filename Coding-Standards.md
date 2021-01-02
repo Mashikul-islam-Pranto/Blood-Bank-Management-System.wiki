@@ -10,6 +10,8 @@ Single and double quotes are using when it is appropriate. Evaluating anything i
 ### **Example:**
 #### echo '<a href="/static/link" title="Yeah yeah!">Link name</a>';
 #### echo "<a href='$link' title='$linktitle'>$linkname</a>";
+```php
+echo '<a href="/static/link" title="Yeah yeah!">Link name</a>';
 
 ### **Indentation**
 Indentation should always reflect the logical structure. 
