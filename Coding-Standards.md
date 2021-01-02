@@ -37,6 +37,7 @@ Braces shall be used for all blocks.
  } else {
    defaultaction();
  }
+```
     ...
 #### if ( condition ) {
 ####    action1();
