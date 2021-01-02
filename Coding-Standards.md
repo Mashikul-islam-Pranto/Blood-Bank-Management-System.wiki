@@ -25,6 +25,19 @@ Indentation should always reflect the logical structure.
 Braces shall be used for all blocks.
 
 ### **Example**
+...
+
+```php
+ if ( condition ) {
+   action1();
+   action2();
+} elseif ( condition2 && condition3 ) {
+   action3();
+   action4();
+ } else {
+   defaultaction();
+ }
+    ...
 #### if ( condition ) {
 ####    action1();
 ####    action2();
