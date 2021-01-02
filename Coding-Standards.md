@@ -25,7 +25,6 @@ Indentation should always reflect the logical structure.
 Braces shall be used for all blocks.
 
 ### **Example**
-...
 
 ```php
  if ( condition ) {
@@ -38,7 +37,6 @@ Braces shall be used for all blocks.
    defaultaction();
  }
 ```
-    ...
 #### if ( condition ) {
 ####    action1();
 ####    action2();
