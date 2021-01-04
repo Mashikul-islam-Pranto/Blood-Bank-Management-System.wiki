@@ -107,7 +107,7 @@ class StringTest extends PHPUnit_TestCase
   }
 ?>``
 
-##### **The first test run**
+##### ****The first test run****
 Now, we can run the first test. Make sure that all the paths are correct and then execute this PHP program.
 
 ``---- stringtest.php ----
@@ -133,7 +133,7 @@ Every function fails the test because your string functions didn't returned what
 
 If you want to call the script through your browser, you have to put the script on a correct Html page and call $result->toHTML () instead of $result->toString().
 
-###### **Implementation**
+###### ****Implementation****
 Ok, let's start with the implementation of our string class.
 
 ``---- string.php ----
