@@ -8,15 +8,7 @@ Normally, you would write a class, do some unsystematic tests using echo() or va
 
 1. design your class/API
 
-2. create a test suite
 
-3. implement the class/API
-
-4. run the test suite
-
-5. fix failures or errors and go to #4 again
-
-It may seem that this will require a lot of time, but this impression is wrong. Creating the test suite using PHPUnit needs only a few minutes and running the test suite only seconds.
 
 == Design a class:
 Let's start with a small example: a string class. First, we create a bunch of functions declarations to work on a string:
