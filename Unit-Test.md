@@ -19,32 +19,32 @@ It may seem that this will require a lot of time, but this impression is wrong. 
 ### **Design a class**
 Let's start with a small example: a string class. First, we create a bunch of functions declarations to work on a string:
 
-``---- string.php ----
+``####---- string.php ----
 
-<?php
-class String
-{
-    //contains the internal data
-    var $data;
+####<?php
+####class String
+####{
+   #### //contains the internal data
+    ####var $data;
 
-    // constructor
-    function String($data) {
+  ####  // constructor
+ ####   function String($data) {
         $this->data = $data;
-    }
+  ####  }
 
-    // creates a deep copy of the string object
-    function copy() {
-    }
+   #### // creates a deep copy of the string object
+  ####  function copy() {
+   #### }
 
-    // adds another string object to this class
-    function add($string) {
-    }
+   #### // adds another string object to this class
+  ####  function add($string) {
+ ####   }
 
-    // returns the formated string
-    function toString($format) {
-    }
-}
-?>``
+  ####  // returns the formated string
+ ####   function toString($format) {
+  ####  }
+####}
+####?>``
 
 #### **Creating test suite**
 Now we can create a test suite, which checks every function of your string class. A test suite is a normal PHP class inherited from PHPUnit_TestCase containing test functions, identified by a leading 'test' in the function name. In the test function, an expected value has to be compared with the result of the function to test. The result of this comparison must delegate to a function of the assert*()-family, which decides if a function passes or fails the test.
