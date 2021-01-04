@@ -168,9 +168,9 @@ class String
 }
 ?>``
 
-The implementation is complete and we can run the test again:
+********The implementation is complete and we can run the test again:********
 
-~>
+``~>
 php -f stringtest.php
 TestCase stringtest->testtostring() passed
 TestCase stringtest->testcopy() passed
@@ -178,13 +178,13 @@ TestCase stringtest->testadd() failed: expected true, actual false
 D'oh! the last test failed! We made a typing mistake. Change line 16 in string.php to
 <?php
 $this->data = $this->data.$string->toString("%s");
-?>
-and run the test again:
+?>``
+********and run the test again:********
 
-~>
-php -f stringtest.php
-TestCase stringtest->testtostring() passed
-TestCase stringtest->testcopy() passed
-TestCase stringtest->testadd() passed
+* ``~>
+* php -f stringtest.php
+* TestCase stringtest->testtostring() passed
+* TestCase stringtest->testcopy() passed
+* TestCase stringtest->testadd() passed``
 
 
