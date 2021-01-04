@@ -181,10 +181,10 @@ $this->data = $this->data.$string->toString("%s");
 ?>``
 ********and run the test again:********
 
-* ``~>
-* php -f stringtest.php
-* TestCase stringtest->testtostring() passed
-* TestCase stringtest->testcopy() passed
-* TestCase stringtest->testadd() passed``
+ ``~>
+ php -f stringtest.php
+ TestCase stringtest->testtostring() passed
+ TestCase stringtest->testcopy() passed
+ TestCase stringtest->testadd() passed``
 
 
