@@ -19,32 +19,32 @@ It may seem that this will require a lot of time, but this impression is wrong. 
 ### **Design a class**
 Let's start with a small example: a string class. First, we create a bunch of functions declarations to work on a string:
 
-``####---- string.php ----
+``---- string.php ----
 
-####<?php
-####class String
-####{
-   #### //contains the internal data
-    ####var $data;
+<?php
+class String
+{
+   //contains the internal data
+   var $data;
 
-  ####  // constructor
- ####   function String($data) {
+   // constructor
+   function String($data) {
         $this->data = $data;
-  ####  }
+  }
 
-   #### // creates a deep copy of the string object
-  ####  function copy() {
-   #### }
+  // creates a deep copy of the string object
+  function copy() {
+  }
 
-   #### // adds another string object to this class
-  ####  function add($string) {
- ####   }
+    // adds another string object to this class
+  function add($string) {
+    }
 
-  ####  // returns the formated string
- ####   function toString($format) {
-  ####  }
-####}
-####?>``
+   // returns the formated string
+   function toString($format) {
+    }
+}
+?>``
 
 #### **Creating test suite**
 Now we can create a test suite, which checks every function of your string class. A test suite is a normal PHP class inherited from PHPUnit_TestCase containing test functions, identified by a leading 'test' in the function name. In the test function, an expected value has to be compared with the result of the function to test. The result of this comparison must delegate to a function of the assert*()-family, which decides if a function passes or fails the test.
@@ -107,7 +107,7 @@ class StringTest extends PHPUnit_TestCase
   }
 ?>``
 
-##### ****The first test run****
+### **The first test run**
 Now, we can run the first test. Make sure that all the paths are correct and then execute this PHP program.
 
 ``---- stringtest.php ----
@@ -133,7 +133,7 @@ Every function fails the test because your string functions didn't returned what
 
 If you want to call the script through your browser, you have to put the script on a correct Html page and call $result->toHTML () instead of $result->toString().
 
-###### ****Implementation****
+### **Implementation**
 Ok, let's start with the implementation of our string class.
 
 ``---- string.php ----
@@ -168,7 +168,7 @@ class String
 }
 ?>``
 
-********The implementation is complete and we can run the test again:********
+### **The implementation is complete and we can run the test again:**
 
 ``~>
 php -f stringtest.php
@@ -179,12 +179,14 @@ D'oh! the last test failed! We made a typing mistake. Change line 16 in string.p
 <?php
 $this->data = $this->data.$string->toString("%s");
 ?>``
-********and run the test again:********
+
+**and run the test again:**
 
  ``~>
  php -f stringtest.php
  TestCase stringtest->testtostring() passed
  TestCase stringtest->testcopy() passed
  TestCase stringtest->testadd() passed``
+Everything is now OK!
 
 
