@@ -12,6 +12,7 @@
 ### **Decisions:**
 
 * Two of our members have completed creating user stories. And now the other two members will do the same. 
+* We will do our projects frond end and back end work before the new year starts.
 
 ### **Actions**
 
