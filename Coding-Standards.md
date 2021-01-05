@@ -17,10 +17,12 @@ Single and double quotes are using when it is appropriate. Evaluating anything i
 Indentation should always reflect the logical structure. 
 
 ### **Example**
-#### [tab]$foo   = 'somevalue';
-#### [tab]$foo2  = 'somevalue2';
-#### [tab]$foo34 = 'somevalue3';
-#### [tab]$foo5  = 'somevalue4';
+```php
+ [tab]$foo   = 'somevalue';
+ [tab]$foo2  = 'somevalue2';
+ [tab]$foo34 = 'somevalue3';
+ [tab]$foo5  = 'somevalue4';
+```
 
 ### **Brace Style**
 Braces shall be used for all blocks.
@@ -38,15 +40,17 @@ Braces shall be used for all blocks.
    defaultaction();
  }
 ```
-#### if ( condition ) {
-####    action1();
-####    action2();
-#### } elseif ( condition2 && condition3 ) {
-####    action3();
-####    action4();
-#### } else {
-####    defaultaction();
-#### }
+```php
+ if ( condition ) {
+    action1();
+    action2();
+ } elseif ( condition2 && condition3 ) {
+    action3();
+    action4();
+ } else {
+    defaultaction();
+ }
+```
 
 ### **Closures (Anonymous Functions)**
 Where appropriate, closures may be used as an alternative to creating new functions to pass as callbacks.
