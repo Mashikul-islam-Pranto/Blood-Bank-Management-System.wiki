@@ -1,2 +1,2 @@
 
-Welcome to the Blood Bank Management wiki!
+# Welcome to the Blood Bank Management wiki!
